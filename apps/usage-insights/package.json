@@ -8,7 +8,7 @@
     "check": "node --check extension.js && vitest run --environment jsdom"
   },
   "devDependencies": {
-    "vitest": "^3.2.4",
-    "jsdom": "^26.0.0"
+    "jsdom": "^26.0.0",
+    "vitest": "^5.1.2"
   }
 }
